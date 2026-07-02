@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portafolio PID 2025</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+min-height:100vh;
+color:white;
+
+}
+
+header{
+
+padding:50px;
+text-align:center;
+
+}
+
+header h1{
+
+font-size:40px;
+
+}
+
+header h2{
+
+font-weight:300;
+margin-top:10px;
+
+}
+
+.container{
+
+width:90%;
+max-width:1200px;
+margin:auto;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:25px;
+margin-bottom:35px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+color:#FFD54F;
+
+}
+
+.info{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+
+}
+
+.item{
+
+background:rgba(255,255,255,.08);
+padding:18px;
+border-radius:15px;
+
+}
+
+.item strong{
+
+color:#FFE082;
+
+}
+
+.unidades{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+
+}
+
+.unidad{
+
+background:white;
+color:#222;
+border-radius:18px;
+padding:30px;
+text-align:center;
+transition:.35s;
+cursor:pointer;
+
+}
+
+.unidad:hover{
+
+transform:translateY(-12px) scale(1.04);
+box-shadow:0 15px 30px rgba(0,0,0,.35);
+
+}
+
+.unidad h2{
+
+margin-bottom:15px;
+color:#1565C0;
+
+}
+
+button{
+
+margin-top:15px;
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#1565C0;
+color:white;
+cursor:pointer;
+font-size:15px;
+
+}
+
+button:hover{
+
+background:#0D47A1;
+
+}
+
+footer{
+
+padding:35px;
+text-align:center;
+font-size:14px;
+opacity:.8;
+
+}
+
+.modal{
+
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.7);
+justify-content:center;
+align-items:center;
+
+}
+
+.modal-content{
+
+background:white;
+color:#222;
+padding:35px;
+border-radius:20px;
+width:85%;
+max-width:500px;
+text-align:center;
+
+}
+
+.close{
+
+float:right;
+font-size:25px;
+cursor:pointer;
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>PORTAFOLIO DIGITAL PID 2025</h1>
+
+<h2>Inferencia Estadística con Python</h2>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h3>👩‍🎓 Información del Estudiante</h3>
+
+<div class="info">
+
+<div class="item">
+
+<strong>Nombre:</strong><br>
+Noelia Bustan
+
+</div>
+
+<div class="item">
+
+<strong>Carrera:</strong><br>
+Ingeniería en Tecnologías de la Información
+
+</div>
+
+<div class="item">
+
+<strong>Asignatura:</strong><br>
+[Nombre de la materia]
+
+</div>
+
+<div class="item">
+
+<strong>Docente:</strong><br>
+Ing. [Nombre del docente]
+
+</div>
+
+<div class="item">
+
+<strong>Ciclo:</strong><br>
+[Ciclo académico]
+
+</div>
+
+<div class="item">
+
+<strong>Fecha:</strong><br>
+01 de julio de 2026
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>🤖 Declaración del uso de Inteligencia Artificial</h3>
+
+<p style="line-height:1.8">
+
+Durante el desarrollo de este portafolio se utilizó Inteligencia Artificial como herramienta de apoyo para fortalecer el aprendizaje, mejorar la documentación del código, comprender conceptos estadísticos y optimizar la presentación de los resultados. Todas las decisiones metodológicas, la interpretación de los resultados y la validación final fueron realizadas por la estudiante.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📂 Contenido del Portafolio</h3>
+
+<div class="unidades">
+
+<div class="unidad" onclick="abrir(1)">
+
+<h2>Unidad I</h2>
+
+<p>Estadística Descriptiva</p>
+
+<button>Ver contenido</button>
+
+</div>
+
+<div class="unidad" onclick="abrir(2)">
+
+<h2>Unidad II</h2>
+
+<p>Inferencia Estadística</p>
+
+<button>Ver contenido</button>
+
+</div>
+
+<div class="unidad" onclick="abrir(3)">
+
+<h2>Unidad III</h2>
+
+<p>Proyecto Integrador</p>
+
+<button>Ver contenido</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Universidad Nacional de Loja • PID 2025 • Portafolio Académico
+
+</footer>
+
+<div class="modal" id="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="cerrar()">&times;</span>
+
+<h2 id="titulo"></h2>
+
+<p id="texto"></p>
+
+</div>
+
+</div>
+
+<script>
+
+function abrir(op){
+
+let titulo=document.getElementById("titulo");
+let texto=document.getElementById("texto");
+
+if(op==1){
+
+titulo.innerHTML="Unidad I";
+
+texto.innerHTML="Aquí puedes colocar los enlaces correspondientes a las actividades, laboratorios y tareas de la Unidad I.";
+
+}
+
+if(op==2){
+
+titulo.innerHTML="Unidad II";
+
+texto.innerHTML="Aquí puedes colocar las APE 06, APE 07, APE 08, APE 09, APE 10, APE 11 y la Evaluación Final.";
+
+}
+
+if(op==3){
+
+titulo.innerHTML="Unidad III";
+
+texto.innerHTML="Aquí puedes colocar el proyecto integrador, informes y evidencias finales.";
+
+}
+
+document.getElementById("modal").style.display="flex";
+
+}
+
+function cerrar(){
+
+document.getElementById("modal").style.display="none";
+
+}
+
+window.onclick=function(event){
+
+let modal=document.getElementById("modal");
+
+if(event.target==modal){
+
+modal.style.display="none";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
