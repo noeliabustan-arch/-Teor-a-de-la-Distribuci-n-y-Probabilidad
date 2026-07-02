@@ -1,391 +1,287 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Portafolio PID 2025</title>
+<title>Portafolio PID 2025 | Noelia Bustan</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+<!-- Bootstrap Icons -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-}
+<!-- AOS -->
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
 
-body{
-
-background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
-min-height:100vh;
-color:white;
-
-}
-
-header{
-
-padding:50px;
-text-align:center;
-
-}
-
-header h1{
-
-font-size:40px;
-
-}
-
-header h2{
-
-font-weight:300;
-margin-top:10px;
-
-}
-
-.container{
-
-width:90%;
-max-width:1200px;
-margin:auto;
-
-}
-
-.card{
-
-background:rgba(255,255,255,.12);
-backdrop-filter:blur(12px);
-border-radius:20px;
-padding:25px;
-margin-bottom:35px;
-box-shadow:0 10px 25px rgba(0,0,0,.3);
-
-}
-
-.card h3{
-
-margin-bottom:15px;
-color:#FFD54F;
-
-}
-
-.info{
-
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:20px;
-
-}
-
-.item{
-
-background:rgba(255,255,255,.08);
-padding:18px;
-border-radius:15px;
-
-}
-
-.item strong{
-
-color:#FFE082;
-
-}
-
-.unidades{
-
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
-
-}
-
-.unidad{
-
-background:white;
-color:#222;
-border-radius:18px;
-padding:30px;
-text-align:center;
-transition:.35s;
-cursor:pointer;
-
-}
-
-.unidad:hover{
-
-transform:translateY(-12px) scale(1.04);
-box-shadow:0 15px 30px rgba(0,0,0,.35);
-
-}
-
-.unidad h2{
-
-margin-bottom:15px;
-color:#1565C0;
-
-}
-
-button{
-
-margin-top:15px;
-padding:12px 20px;
-border:none;
-border-radius:10px;
-background:#1565C0;
-color:white;
-cursor:pointer;
-font-size:15px;
-
-}
-
-button:hover{
-
-background:#0D47A1;
-
-}
-
-footer{
-
-padding:35px;
-text-align:center;
-font-size:14px;
-opacity:.8;
-
-}
-
-.modal{
-
-display:none;
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background:rgba(0,0,0,.7);
-justify-content:center;
-align-items:center;
-
-}
-
-.modal-content{
-
-background:white;
-color:#222;
-padding:35px;
-border-radius:20px;
-width:85%;
-max-width:500px;
-text-align:center;
-
-}
-
-.close{
-
-float:right;
-font-size:25px;
-cursor:pointer;
-font-weight:bold;
-
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
+<!--======================
+NAVBAR
+=======================-->
+
 <header>
 
-<h1>PORTAFOLIO DIGITAL PID 2025</h1>
+<nav class="navbar">
 
-<h2>Inferencia Estadística con Python</h2>
+<div class="logo">
+
+<img src="assets/img/logo-unl.png">
+
+<h2>PID 2025</h2>
+
+</div>
+
+<ul class="menu">
+
+<li><a href="#inicio">Inicio</a></li>
+
+<li><a href="#perfil">Perfil</a></li>
+
+<li><a href="#unidades">Unidades</a></li>
+
+<li><a href="#ia">Uso de IA</a></li>
+
+<li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+<div class="acciones">
+
+<button id="darkMode">
+
+<i class="bi bi-moon-stars-fill"></i>
+
+</button>
+
+</div>
+
+</nav>
 
 </header>
 
-<div class="container">
+<!--======================
+HERO
+=======================-->
 
-<div class="card">
+<section id="inicio" class="hero">
 
-<h3>👩‍🎓 Información del Estudiante</h3>
+<div class="hero-left"
+data-aos="fade-right">
 
-<div class="info">
+<h4>Universidad Nacional de Loja</h4>
 
-<div class="item">
+<h1>
 
-<strong>Nombre:</strong><br>
+Portafolio Digital<br>
+
+PID 2025
+
+</h1>
+
+<p>
+
+Evaluación del aprendizaje de Inferencia Estadística
+mediante Python y Google Colab.
+
+</p>
+
+<a href="#perfil" class="btnPrincipal">
+
+Comenzar
+
+</a>
+
+</div>
+
+<div class="hero-right"
+data-aos="zoom-in">
+
+<img src="assets/img/avatar.png"
+class="avatar">
+
+</div>
+
+</section>
+
+<!--======================
+PERFIL
+=======================-->
+
+<section
+id="perfil"
+class="glass">
+
+<h2
+data-aos="fade-up">
+
+👩‍🎓 Información del Estudiante
+
+</h2>
+
+<div class="grid">
+
+<div class="card"
+data-aos="fade-up">
+
+<i class="bi bi-person-circle"></i>
+
+<h3>Nombre</h3>
+
+<p>
+
 Noelia Bustan
-
-</div>
-
-<div class="item">
-
-<strong>Carrera:</strong><br>
-Ingeniería en Tecnologías de la Información
-
-</div>
-
-<div class="item">
-
-<strong>Asignatura:</strong><br>
-[Nombre de la materia]
-
-</div>
-
-<div class="item">
-
-<strong>Docente:</strong><br>
-Ing. [Nombre del docente]
-
-</div>
-
-<div class="item">
-
-<strong>Ciclo:</strong><br>
-[Ciclo académico]
-
-</div>
-
-<div class="item">
-
-<strong>Fecha:</strong><br>
-01 de julio de 2026
-
-</div>
-
-</div>
-
-</div>
-
-<div class="card">
-
-<h3>🤖 Declaración del uso de Inteligencia Artificial</h3>
-
-<p style="line-height:1.8">
-
-Durante el desarrollo de este portafolio se utilizó Inteligencia Artificial como herramienta de apoyo para fortalecer el aprendizaje, mejorar la documentación del código, comprender conceptos estadísticos y optimizar la presentación de los resultados. Todas las decisiones metodológicas, la interpretación de los resultados y la validación final fueron realizadas por la estudiante.
 
 </p>
 
 </div>
 
-<div class="card">
+<div class="card"
+data-aos="fade-up">
 
-<h3>📂 Contenido del Portafolio</h3>
+<i class="bi bi-mortarboard-fill"></i>
 
-<div class="unidades">
+<h3>Carrera</h3>
 
-<div class="unidad" onclick="abrir(1)">
+<p>
 
-<h2>Unidad I</h2>
+Ingeniería en Tecnologías de la Información
 
-<p>Estadística Descriptiva</p>
-
-<button>Ver contenido</button>
-
-</div>
-
-<div class="unidad" onclick="abrir(2)">
-
-<h2>Unidad II</h2>
-
-<p>Inferencia Estadística</p>
-
-<button>Ver contenido</button>
+</p>
 
 </div>
 
-<div class="unidad" onclick="abrir(3)">
+<div class="card"
+data-aos="fade-up">
 
-<h2>Unidad III</h2>
+<i class="bi bi-book-fill"></i>
 
-<p>Proyecto Integrador</p>
+<h3>Asignatura</h3>
 
-<button>Ver contenido</button>
+<p>
+
+Inferencia Estadística
+
+</p>
+
+</div>
+
+<div class="card"
+data-aos="fade-up">
+
+<i class="bi bi-person-workspace"></i>
+
+<h3>Docente</h3>
+
+<p>
+
+Ing. ______________________
+
+</p>
+
+</div>
+
+<div class="card"
+data-aos="fade-up">
+
+<i class="bi bi-calendar-event-fill"></i>
+
+<h3>Ciclo</h3>
+
+<p>
+
+Abril – Agosto 2026
+
+</p>
+
+</div>
+
+<div class="card"
+data-aos="fade-up">
+
+<i class="bi bi-calendar-check-fill"></i>
+
+<h3>Fecha</h3>
+
+<p>
+
+Julio 2026
+
+</p>
 
 </div>
 
 </div>
 
-</div>
+</section>
+
+<!--======================
+DECLARACIÓN IA
+=======================-->
+
+<section
+id="ia"
+class="glass">
+
+<h2
+data-aos="fade-up">
+
+🤖 Declaración del uso de Inteligencia Artificial
+
+</h2>
+
+<div
+class="ia-box"
+data-aos="zoom-in">
+
+<p>
+
+Durante el desarrollo de este portafolio se utilizó
+Inteligencia Artificial como herramienta de apoyo para
+la generación de ideas, documentación del código,
+comprensión de conceptos estadísticos y mejora de la
+presentación de resultados.
+
+Todas las decisiones metodológicas, el desarrollo,
+la interpretación de resultados y la validación final
+fueron realizadas por la estudiante.
+
+</p>
 
 </div>
 
-<footer>
+</section>
 
-Universidad Nacional de Loja • PID 2025 • Portafolio Académico
+<!--
+CONTINÚA EN LA PARTE 2
+-->
 
-</footer>
-
-<div class="modal" id="modal">
-
-<div class="modal-content">
-
-<span class="close" onclick="cerrar()">&times;</span>
-
-<h2 id="titulo"></h2>
-
-<p id="texto"></p>
-
-</div>
-
-</div>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
 <script>
 
-function abrir(op){
+AOS.init({
 
-let titulo=document.getElementById("titulo");
-let texto=document.getElementById("texto");
+duration:1200,
 
-if(op==1){
+once:true
 
-titulo.innerHTML="Unidad I";
-
-texto.innerHTML="Aquí puedes colocar los enlaces correspondientes a las actividades, laboratorios y tareas de la Unidad I.";
-
-}
-
-if(op==2){
-
-titulo.innerHTML="Unidad II";
-
-texto.innerHTML="Aquí puedes colocar las APE 06, APE 07, APE 08, APE 09, APE 10, APE 11 y la Evaluación Final.";
-
-}
-
-if(op==3){
-
-titulo.innerHTML="Unidad III";
-
-texto.innerHTML="Aquí puedes colocar el proyecto integrador, informes y evidencias finales.";
-
-}
-
-document.getElementById("modal").style.display="flex";
-
-}
-
-function cerrar(){
-
-document.getElementById("modal").style.display="none";
-
-}
-
-window.onclick=function(event){
-
-let modal=document.getElementById("modal");
-
-if(event.target==modal){
-
-modal.style.display="none";
-
-}
-
-}
+});
 
 </script>
 
+<script src="script.js"></script>
+
 </body>
+
 </html>
